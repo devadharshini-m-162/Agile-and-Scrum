@@ -1,4 +1,4 @@
-Agile and Scrum Assignments
+# Agile and Scrum Assignments
 
 This README is the single overview for the Day 3 backlog workshop and Day 4 sprint simulation. Each set includes Jira import data and supporting notes for planning, user stories, Scrum events, estimation, prioritisation, and Definition of Ready/Done.
 
