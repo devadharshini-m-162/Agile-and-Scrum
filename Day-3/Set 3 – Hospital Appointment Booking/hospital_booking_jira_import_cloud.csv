@@ -1,0 +1,18 @@
+WorkType,Summary,Description,Work item ID,Parent,Status,Priority,Labels,Story point estimate
+Epic,Appointment Booking,"Patients can search doctors by specialty, select slots and confirm bookings effortlessly.",1,,To Do,,,
+Epic,Rescheduling and Cancellation,Patients can modify dates/times or cancel appointments with immediate slot release.,2,,To Do,,,
+Epic,Reminders and Notifications,"Automated SMS, push and WhatsApp reminders before appointments with direct confirm/cancel actions.",3,,To Do,,,
+Epic,Doctor Schedule Management,"Doctors and clinical administrators can configure consulting hours, block leave and view daily rosters.",4,,To Do,,,
+Story,Search doctor by specialty and hospital branch,"As a patient, I want to filter and search doctors by medical department and branch location, so that I can consult the right specialist nearby.",5,1,To Do,High,MoSCoW-Must,3
+Story,View real-time doctor available calendar slots,"As a patient, I want to view an updated calendar of doctor availability in real-time, so that I can pick a convenient time.",6,1,To Do,High,MoSCoW-Must,5
+Story,Lock and confirm appointment booking,"As a patient, I want to book a selected slot and receive a unique booking reference code, so that my consultation is guaranteed.",7,1,To Do,High,MoSCoW-Must,5
+Story,Add symptoms and visit reason note,"As a patient, I want to type in primary symptoms and consultation notes when booking, so that the physician is briefed prior to the visit.",8,1,To Do,Low,MoSCoW-Could,2
+Story,View upcoming and past appointments,"As a patient, I want to see a list of my upcoming and historical consultations, so that I can review doctor advice or modify upcoming visits.",9,2,To Do,High,MoSCoW-Must,3
+Story,Reschedule appointment to alternative slot,"As a patient, I want to reschedule an upcoming appointment to a new date and time without cancelling, so that I keep continuity of care.",10,2,To Do,High,MoSCoW-Must,5
+Story,Cancel appointment with immediate slot release,"As a patient, I want to cancel my scheduled appointment with a single tap, so that the slot is immediately made available to other patients.",11,2,To Do,High,MoSCoW-Must,3
+Story,Automated 24h and 2h SMS/Push reminder,"As a patient, I want to receive timely reminder alerts 24 hours and 2 hours before my appointment, so that I do not miss my consultation.",12,3,To Do,High,MoSCoW-Must,3
+Story,Interactive reminder response (Confirm/Cancel),"As a patient, I want to tap 'Confirm' or 'Cancel' directly from the reminder notification, so that the clinic knows if I will attend.",13,3,To Do,Medium,MoSCoW-Should,5
+Story,Calendar sync integration (Google / Apple Calendar),"As a patient, I want to export my appointment to my smartphone calendar, so that it seamlessly fits my schedule.",14,3,To Do,Low,MoSCoW-Could,2
+Story,Doctor consulting hours and slot interval configuration,"As a doctor or clinic admin, I want to configure weekly working hours and slot durations (e.g., 15 mins), so that the booking system creates proper availability slots.",15,4,To Do,High,MoSCoW-Must,5
+Story,Block emergency leave and blackout dates,"As a doctor, I want to block dates or specific hours for emergencies or leave, so that patients cannot book when I am unavailable.",16,4,To Do,High,MoSCoW-Must,3
+Story,Daily patient queue and appointment roster,"As a doctor, I want to view a chronological roster of today's booked patients with patient status, so that consultations run punctually.",17,4,To Do,Medium,MoSCoW-Should,3

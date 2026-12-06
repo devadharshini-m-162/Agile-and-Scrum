@@ -1,0 +1,17 @@
+WorkType,Summary,Description,Work item ID,Parent,Status,Priority,Labels,Story point estimate
+Epic,Browse and Search,"Shoppers can find the groceries they want quickly by search, category and filters.",1,,To Do,,,
+Epic,Cart and Checkout,"Shoppers can build a cart, apply offers and pay securely online.",2,,To Do,,,
+Epic,Delivery Tracking,Shoppers can pick a delivery slot and follow their order until it arrives.,3,,To Do,,,
+Epic,Account and Orders,"Shoppers can sign up, manage addresses and revisit or repeat past orders.",4,,To Do,,,
+Story,Search products by name,"As a shopper, I want to search for groceries by name, so that I can find the items I need without scrolling through the whole catalogue.",5,1,To Do,High,MoSCoW-Must,3
+Story,Browse products by category,"As a shopper, I want to browse products by category (for example Fruits, Dairy, Snacks), so that I can discover items when I do not know the exact name.",6,1,To Do,High,MoSCoW-Must,3
+Story,Filter and sort search results,"As a shopper, I want to filter results by price and brand and sort them, so that I can pick the best option for my budget.",7,1,To Do,Medium,MoSCoW-Should,5
+Story,"Add, remove and update items in cart","As a shopper, I want to add items to my cart and change or remove quantities, so that I can review my basket before paying.",8,2,To Do,High,MoSCoW-Must,3
+Story,Apply a promo code at checkout,"As a shopper, I want to apply a promo code at checkout, so that I can get the discount I am entitled to.",9,2,To Do,Low,MoSCoW-Could,3
+Story,Pay online with UPI or card,"As a shopper, I want to pay for my order using UPI or a debit/credit card, so that I can complete my purchase without paying cash on delivery.",10,2,To Do,High,MoSCoW-Must,8
+Story,Choose a delivery slot,"As a shopper, I want to choose a delivery time slot at checkout, so that the order reaches me when I am at home.",11,3,To Do,High,MoSCoW-Must,5
+Story,Track order status live,"As a shopper, I want to see my order status and the delivery partner's live location on a map, so that I know when my groceries will arrive.",12,3,To Do,Medium,MoSCoW-Should,13
+Story,Get delivery notifications,"As a shopper, I want to receive a push notification when my order is dispatched and when it is nearby, so that I do not have to keep checking the app.",13,3,To Do,Low,MoSCoW-Could,5
+Story,Register and log in with mobile OTP,"As a new shopper, I want to register and log in using my mobile number and an OTP, so that I can place orders without remembering a password.",14,4,To Do,High,MoSCoW-Must,5
+Story,Save multiple delivery addresses,"As a shopper, I want to save several delivery addresses (home, work), so that I can choose one quickly at checkout.",15,4,To Do,Medium,MoSCoW-Should,2
+Story,View order history and reorder,"As a returning shopper, I want to see my past orders and reorder them in one tap, so that I can repeat my regular grocery shop quickly.",16,4,To Do,Low,MoSCoW-Could,5

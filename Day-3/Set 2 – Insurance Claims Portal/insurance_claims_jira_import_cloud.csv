@@ -1,0 +1,18 @@
+WorkType,Summary,Description,Work item ID,Parent,Status,Priority,Labels,Story point estimate
+Epic,Claim Registration,Policyholders can register and submit new claims smoothly with automated validation.,1,,To Do,,,
+Epic,Document Upload,"Policyholders can attach digital proofs, estimates and incident photos with validation.",2,,To Do,,,
+Epic,Claim Tracking,"Real-time status tracking, audit history, and visual progress bar for active claims.",3,,To Do,,,
+Epic,Settlement Notifications,Automated multi-channel alerts and payout breakdown updates across claim milestones.,4,,To Do,,,
+Story,Basic claim initiation by policy number,"As an insured customer, I want to initiate a claim by providing my policy number and incident date, so that the portal can verify active coverage and open a claim draft.",5,1,To Do,High,MoSCoW-Must,3
+Story,Incident type and details capture,"As an insured customer, I want to describe the loss event (accident, theft, property damage) with time and location, so that the claims adjuster understands the scope.",6,1,To Do,High,MoSCoW-Must,5
+Story,Third-party and witness details capture,"As an insured customer, I want to record third-party details and witness contacts involved in the incident, so that the insurer can coordinate subrogation and liability.",7,1,To Do,Medium,MoSCoW-Should,3
+Story,Review and confirm claim submission,"As an insured customer, I want to review an editable summary of my entire claim before final submission, so that I ensure all details are accurate.",8,1,To Do,High,MoSCoW-Must,2
+Story,Upload loss photos and invoices,"As a claimant, I want to upload damage photos, medical bills and repair estimates (PDF/JPG/PNG up to 10MB), so that the claims handler can assess damages.",9,2,To Do,High,MoSCoW-Must,3
+Story,Client-side file validation and malware scan,"As a system security administrator, I want files to be scanned for virus and checked for MIME type and file size, so that malicious uploads are rejected immediately.",10,2,To Do,High,MoSCoW-Must,5
+Story,Document categorisation and tagging,"As a claimant, I want to categorize each uploaded file (e.g. Police Report, Medical Bill, Repair Estimate), so that the claim reviewer finds evidence quickly.",11,2,To Do,Medium,MoSCoW-Should,2
+Story,Real-time visual claim status progress bar,"As a claimant, I want to see a visual progress tracker (Submitted -> Review -> Assessment -> Settlement), so that I know where my claim is without calling customer care.",12,3,To Do,High,MoSCoW-Must,5
+Story,Adjuster notes and query response interface,"As a claimant, I want to view adjuster queries and respond or submit clarifying notes directly, so that blockers are resolved quickly.",13,3,To Do,Medium,MoSCoW-Should,5
+Story,Audit timeline of claim actions,"As a claims auditor, I want a timestamped chronological log of all claim status changes and review notes, so that compliance is maintained.",14,3,To Do,Low,MoSCoW-Could,3
+Story,SMS and email notification on claim milestone,"As a claimant, I want to receive instant SMS and email notifications whenever my claim changes status or is approved, so that I stay informed.",15,4,To Do,High,MoSCoW-Must,3
+Story,Settlement breakdown and payout details,"As a claimant, I want to view the final approved settlement amount breakdown (deductible, approved items, payment date), so that I understand my reimbursement.",16,4,To Do,Medium,MoSCoW-Should,5
+Story,Notification preference configuration,"As a policyholder, I want to configure whether I receive SMS, email, or in-app alerts, so that I receive updates through my preferred channel.",17,4,To Do,Low,MoSCoW-Could,2
